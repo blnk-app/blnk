@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark) and (min-width: 761px)">
+  <meta name="theme-color" content="#ffffff">
+  <script>(function(d){d.classList.add("js");if(matchMedia("(pointer: coarse)").matches&&!/Windows NT/.test(navigator.userAgent))d.classList.add("phone");var t=null;try{t=localStorage.getItem("theme")}catch(e){}var narrow=matchMedia("(max-width: 760px)").matches;if(narrow){document.querySelectorAll("meta[name=theme-color]").forEach(function(m){m.content="#ffffff"})}if(t==="dark"||t==="light"){d.dataset.theme=t;if(!narrow)document.querySelectorAll("meta[name=theme-color]").forEach(function(m){m.content=t==="dark"?"#0b0b0c":"#ffffff"})}if(!narrow&&(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)))d.classList.add("dark");try{if(localStorage.getItem("beta-bar")==="closed")d.classList.add("no-beta-bar")}catch(e){}try{if(/(^|; )geo=UA/.test(document.cookie)||(navigator.languages||[navigator.language||""]).some(function(l){return/^uk/i.test(l)}))d.classList.add("no-ru")}catch(e){}})(document.documentElement)</script>
+  <title>Пипетка цвета с экрана и линейка в пикселях — BLNK</title>
+  <meta name="description" content="Узнайте цвет любой точки экрана в HEX, RGB или HSL и измерьте расстояние в пикселях. Пипетка, лупа и линейка встроены в окно снимка BLNK.">
+  <link rel="canonical" href="https://blnkapp.com/ru/features/color-picker/">
+  <link rel="alternate" hreflang="en" href="https://blnkapp.com/features/color-picker/">
+  <link rel="alternate" hreflang="ru" href="https://blnkapp.com/ru/features/color-picker/">
+  <link rel="alternate" hreflang="uk" href="https://blnkapp.com/uk/features/color-picker/">
+  <link rel="alternate" hreflang="x-default" href="https://blnkapp.com/features/color-picker/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BLNK">
+  <meta property="og:title" content="Пипетка цвета с экрана и линейка в пикселях — BLNK">
+  <meta property="og:description" content="Узнайте цвет любой точки экрана в HEX, RGB или HSL и измерьте расстояние в пикселях. Пипетка, лупа и линейка встроены в окно снимка BLNK.">
+  <meta property="og:url" content="https://blnkapp.com/ru/features/color-picker/">
+  <meta property="og:image" content="https://blnkapp.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BLNK — Capture ideas before they’re gone">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-site-verification" content="6lBk9ajfS2st2dd7YmWNk2uYQ9sTA4eKZxbR4c55Ggk">
+  <link rel="icon" href="../../../icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../style.css?v=59113eac">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://blnkapp.com/ru/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Возможности",
+        "item": "https://blnkapp.com/ru/features/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Пипетка и линейка",
+        "item": "https://blnkapp.com/ru/features/color-picker/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <div class="lang-banner" hidden></div>
+  <div class="beta-bar">
+    <p>BLNK в бете и бесплатен до 1 марта 2027. Станьте бета-тестером — получите Pro на год. <a href="../../../ru/beta/">Оставить заявку →</a></p>
+    <button class="beta-bar-close" type="button" aria-label="Закрыть">×</button>
+  </div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../../../ru/">
+        <svg class="logo" viewBox="-6.75 -6.75 619.35 168.8" aria-hidden="true" focusable="false"><path transform="translate(-6.75 -6.75) scale(1.688)" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/><path transform="translate(220.3 27.65)" fill="currentColor" d="M85.43 69.32Q85.43 84.03 75.1 92.02Q64.78 100 45.61 100H0V0H42.47Q82.29 0 82.29 24.2Q82.29 29.43 79.78 33.79Q77.27 38.15 72.14 41.42Q67.02 44.7 60.88 45.89V46.16Q67.99 47 73.64 50.38Q79.29 53.77 82.36 58.82Q85.43 63.88 85.43 69.32Z M50.28 29.43Q50.28 20.15 35.7 20.15H30.13V39.05H38.84Q43.86 39.05 47.07 36.37Q50.28 33.68 50.28 29.43Z M53.42 69.18Q53.42 64.85 50.28 62.06Q47.14 59.27 41.98 59.27H30.13V79.71H40.17Q46.3 79.71 49.86 76.88Q53.42 74.06 53.42 69.18Z M101.53 100V0H131.66V76.43H166.11V100Z M251.53 100 216.24 51.74Q212.06 46.03 209.41 41.42H209.13Q209.55 48.81 209.55 58.02V100H181.65V0H210.11L243.93 45.89Q244.56 46.79 245.46 48.05Q246.37 49.3 247.27 50.63Q248.18 51.95 248.98 53.21Q249.79 54.46 250.2 55.44H250.48Q250.06 52.37 250.06 44.84V0H277.96V100Z M355.78 100 333.6 57.74Q331.37 52.72 330.95 50.84H330.61V100H300.48V0H330.61V47.56H330.95Q332.28 43.79 333.95 40.59L353.9 0H389.6L361.22 47.7L392.32 100Z"/></svg><span class="sr-only">BLNK</span>
+      </a>
+      <nav class="links" id="menu" aria-label="Меню">
+        <a href="../../../ru/features/">Возможности</a>
+        <a href="../../../ru/docs/">Инструкции</a>
+        <a href="../../../ru/download/">Скачать</a>
+        <a href="../../../ru/changelog/">Что нового</a>
+        <a href="../../../ru/about/">О проекте</a>
+        <details class="lang-menu in-menu"><summary><span class="sr-only">Язык: </span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>Русский</span></summary><ul aria-label="Язык"><li class="lang-en"><a href="../../../features/color-picker/" hreflang="en" lang="en">English</a></li><li class="lang-ru"><a href="../../../ru/features/color-picker/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li><li class="lang-uk"><a href="../../../uk/features/color-picker/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
+        <button class="button share menu-cta" type="button" hidden data-url="https://blnkapp.com/ru/" data-text="BLNK — скриншотер для Windows. Скачать на компьютере:" data-done="Ссылка скопирована"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg><span>Отправить ссылку на ПК</span></button>
+      </nav>
+      <div class="tools">
+        <button class="theme-toggle in-header" type="button" hidden data-dark="Включить тёмную тему" data-light="Включить светлую тему" aria-label="Включить тёмную тему"><svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2.6-4.3 6-6.5 10-6.5S19.4 7.7 22 12c-2.6 4.3-6 6.5-10 6.5S4.6 16.3 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg><svg class="eye-closed" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11c2.6 3.6 6 5.4 10 5.4s7.4-1.8 10-5.4"/><path d="M5.2 14.6 3.6 17M9 16.2l-.7 2.7M15 16.2l.7 2.7M18.8 14.6l1.6 2.4"/></svg></button>
+        <a class="button small" data-asset="_x64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_x64-setup.exe">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.3 6.5 1.4v6.2H0zM7.3 1.3 16 0v7.6H7.3zM0 8.4h6.5v6.2L0 13.7zM7.3 8.4H16V16l-8.7-1.3z"/></svg><span>Скачать</span>
+        </a>
+        <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="menu"
+          aria-label="Открыть меню" data-open="Открыть меню" data-close="Закрыть меню">
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="doc">
+        <nav class="crumbs" aria-label="Навигационная цепочка"><ol><li><a href="../../../ru/">Главная</a></li><li><a href="../../../ru/features/">Возможности</a></li><li aria-current="page">Пипетка и линейка</li></ol></nav>
+        <article>
+        <h1>Пипетка цвета и линейка в пикселях</h1>
+        
+        <p class="lead">Нажмите PrtSc, наведите курсор на любую точку экрана и нажмите C: код цвета окажется в буфере. Там же, в окне снимка, есть линейка — клавиша M.</p>
+        <figure class="shot scene-shot idle" data-anim><svg class="scene cp" viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"><style>.cp .sa{animation-duration:14s}.cp-dim{animation-name:cp-dim;}@keyframes cp-dim{0%,2.9%{opacity:0}3%{opacity:1}54.9%{opacity:1}55%,100%{opacity:0}}.cp-mag{animation-name:cp-mag;}@keyframes cp-mag{0%,9.9%{opacity:0}10%{opacity:1}32.9%{opacity:1}33%,100%{opacity:0}}.cp-kc{animation-name:cp-kc;}@keyframes cp-kc{0%,16.9%{opacity:0}17%{opacity:1}23.9%{opacity:1}24%,100%{opacity:0}}.cp-n1{animation-name:cp-n1;}@keyframes cp-n1{0%,17.9%{opacity:0}18%{opacity:1}30.9%{opacity:1}31%,100%{opacity:0}}.cp-r1{animation-name:cp-r1;transform-origin:50% 50%}@keyframes cp-r1{0%,32.9%{opacity:0;transform:scale(.3)}33%{opacity:.9}37%,100%{opacity:0;transform:scale(1.6)}}.cp-menu{animation-name:cp-menu;}@keyframes cp-menu{0%,33.9%{opacity:0}34%{opacity:1}45.9%{opacity:1}46%,100%{opacity:0}}.cp-hov{animation-name:cp-hov;}@keyframes cp-hov{0%,39.9%{opacity:0}40%{opacity:1}45.9%{opacity:1}46%,100%{opacity:0}}.cp-n2{animation-name:cp-n2;}@keyframes cp-n2{0%,46%{opacity:0}46.1%{opacity:1}54.8%{opacity:1}54.9%,100%{opacity:0}}.cp-sel{animation-name:cp-sel;}@keyframes cp-sel{0%,54.9%{opacity:0}55%,96%{opacity:1}99%,100%{opacity:0}}.cp-grow{animation-name:cp-grow;transform-origin:0 0}@keyframes cp-grow{0%,55%{transform:scale(0)}61%,100%{transform:scale(1)}}.cp-ui{animation-name:cp-ui;}@keyframes cp-ui{0%,61.4%{opacity:0}61.5%,100%{opacity:1}}.cp-km{animation-name:cp-km;}@keyframes cp-km{0%,63.9%{opacity:0}64%{opacity:1}70.9%{opacity:1}71%,100%{opacity:0}}.cp-line{animation-name:cp-line;transform-origin:0 50%}@keyframes cp-line{0%,71%{transform:scaleX(0);opacity:0}71.1%{transform:scaleX(0);opacity:1}78%,100%{transform:scaleX(1);opacity:1}}.cp-end{animation-name:cp-end;}@keyframes cp-end{0%,77.9%{opacity:0}78%,100%{opacity:1}}.cp-cur{animation-name:cp-cur;}@keyframes cp-cur{0%{transform:translate(760px,640px);opacity:0}3%{transform:translate(760px,640px);opacity:1}10%,36%{transform:translate(556px,474px);opacity:1}41%,45%{transform:translate(678px,574px);opacity:1}53%,55%{transform:translate(360px,180px);opacity:1}61%,63%{transform:translate(960px,380px);opacity:1}70%,71%{transform:translate(620px,280px);opacity:1}78%,80%{transform:translate(700px,280px);opacity:1}85%,92%{transform:translate(860px,330px);opacity:1}96%,100%{transform:translate(860px,330px);opacity:0}}</style><defs><mask id="cp-hole"><rect width="1200" height="750" fill="#fff"/><rect class="sa cp-grow" x="360" y="180" width="600" height="200" fill="#000"/></mask></defs><defs><clipPath id="cp-f"><rect width="1200" height="750" rx="28"/></clipPath></defs><g clip-path="url(#cp-f)"><rect class="scene-bg" width="1200" height="750"/><rect x="150" y="72" width="900" height="630" rx="16" fill="#0b0b0c" fill-opacity=".05"/><rect x="150" y="66" width="900" height="630" rx="16" fill="#0b0b0c" fill-opacity=".04"/><rect x="150" y="60" width="900" height="630" rx="16" fill="#fff"/><rect x="150.5" y="60.5" width="899" height="629" rx="15.5" fill="none" stroke="#e4e4e2"/><g fill="#e4e4e2"><circle cx="174" cy="83" r="5.5"/><circle cx="192" cy="83" r="5.5"/><circle cx="210" cy="83" r="5.5"/></g><path d="M150 106H1050" stroke="#ececea"/><path d="M330 106V690" stroke="#ececea"/><rect x="190" y="140" width="100" height="10" rx="5.0" fill="#0b0b0c"/><rect x="190" y="176" width="84" height="10" rx="5.0" fill="#e4e4e2"/><rect x="190" y="212" width="110" height="10" rx="5.0" fill="#e4e4e2"/><rect x="190" y="248" width="70" height="10" rx="5.0" fill="#e4e4e2"/><rect x="380" y="140" width="220" height="18" rx="4" fill="#0b0b0c"/><rect x="380" y="200" width="240" height="160" rx="10" fill="#f5f5f4"/><rect x="400" y="222" width="90" height="10" rx="5.0" fill="#0b0b0c"/><rect x="400" y="250" width="180" height="8" rx="4.0" fill="#e4e4e2"/><rect x="400" y="268" width="150" height="8" rx="4.0" fill="#e4e4e2"/><rect x="400" y="316" width="70" height="22" rx="6" fill="#dcdcda"/><rect x="700" y="200" width="240" height="160" rx="10" fill="#f5f5f4"/><rect x="720" y="222" width="90" height="10" rx="5.0" fill="#0b0b0c"/><rect x="720" y="250" width="180" height="8" rx="4.0" fill="#e4e4e2"/><rect x="720" y="268" width="150" height="8" rx="4.0" fill="#e4e4e2"/><rect x="720" y="316" width="70" height="22" rx="6" fill="#dcdcda"/><rect x="380" y="430" width="180" height="48" rx="8" fill="#0A84FF"/><rect x="430" y="450" width="80" height="8" rx="4.0" fill="#fff"/><rect x="380" y="520" width="560" height="9" rx="4.5" fill="#e4e4e2"/><rect x="380" y="542" width="480" height="9" rx="4.5" fill="#e4e4e2"/><rect x="380" y="564" width="520" height="9" rx="4.5" fill="#e4e4e2"/><rect class="sa s-tmp cp-dim" width="1200" height="750" fill="#000" fill-opacity=".4"/><g class="sa s-tmp cp-mag"><rect x="579" y="497" width="182" height="208" fill="#202124"/><rect x="580" y="498" width="180" height="180" fill="#fff"/><rect x="580" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="498" width="12" height="12" fill="rgb(10,132,255)"/><rect x="580" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="510" width="12" height="12" fill="rgb(10,132,255)"/><rect x="580" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="522" width="12" height="12" fill="rgb(10,132,255)"/><rect x="580" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="534" width="12" height="12" fill="rgb(10,132,255)"/><rect x="580" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="546" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="546" width="12" height="12" fill="rgb(41,147,255)"/><rect x="580" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="558" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="558" width="12" height="12" fill="rgb(102,178,255)"/><rect x="580" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="570" width="12" height="12" fill="rgb(10,132,255)"/><rect x="700" y="570" width="12" height="12" fill="rgb(209,232,255)"/><rect x="580" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="582" width="12" height="12" fill="rgb(10,132,255)"/><rect x="688" y="582" width="12" height="12" fill="rgb(117,186,255)"/><rect x="580" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="594" width="12" height="12" fill="rgb(10,132,255)"/><rect x="676" y="594" width="12" height="12" fill="rgb(56,155,255)"/><rect x="688" y="594" width="12" height="12" fill="rgb(240,247,255)"/><rect x="580" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="640" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="652" y="606" width="12" height="12" fill="rgb(10,132,255)"/><rect x="664" y="606" width="12" height="12" fill="rgb(117,186,255)"/><rect x="676" y="606" width="12" height="12" fill="rgb(240,247,255)"/><rect x="580" y="618" width="12" height="12" fill="rgb(10,132,255)"/><rect x="592" y="618" width="12" height="12" fill="rgb(10,132,255)"/><rect x="604" y="618" width="12" height="12" fill="rgb(10,132,255)"/><rect x="616" y="618" width="12" height="12" fill="rgb(10,132,255)"/><rect x="628" y="618" width="12" height="12" fill="rgb(41,147,255)"/><rect x="640" y="618" width="12" height="12" fill="rgb(102,178,255)"/><rect x="652" y="618" width="12" height="12" fill="rgb(209,232,255)"/><path d="M592 498v180M580 510h180M604 498v180M580 522h180M616 498v180M580 534h180M628 498v180M580 546h180M640 498v180M580 558h180M652 498v180M580 570h180M664 498v180M580 582h180M676 498v180M580 594h180M688 498v180M580 606h180M700 498v180M580 618h180M712 498v180M580 630h180M724 498v180M580 642h180M736 498v180M580 654h180M748 498v180M580 666h180" stroke="#303030" stroke-opacity=".55"/><rect x="664" y="582" width="12" height="12" fill="none" stroke="#e8eaed" stroke-width="2"/><rect x="579" y="497" width="182" height="182" fill="none" stroke="#e8eaed" stroke-width="1.5"/><text x="588" y="697" font-size="14" fill="#e8eaed">556, 474  #0A84FF</text></g><g class="sa s-tmp cp-n1"><rect x="580" y="432" width="168" height="30" rx="3" fill="#202124"/><text x="592" y="452" font-size="14" fill="#e8eaed">Скопировано #0A84FF</text></g><g class="sa s-tmp cp-menu"><rect x="558" y="478" width="300" height="156" rx="8" fill="#fff" stroke="#d4d4d2"/><rect class="sa s-tmp cp-hov" x="563" y="556" width="290" height="36" rx="5" fill="#ececea"/><text x="576" y="507" font-size="15" fill="#202124">HEX</text><text x="840" y="507" text-anchor="end" font-size="15" fill="#5f6166">#0A84FF</text><text x="576" y="543" font-size="15" fill="#202124">HEX без #</text><text x="840" y="543" text-anchor="end" font-size="15" fill="#5f6166">0A84FF</text><text x="576" y="579" font-size="15" fill="#202124">RGB</text><text x="840" y="579" text-anchor="end" font-size="15" fill="#5f6166">rgb(10, 132, 255)</text><text x="576" y="615" font-size="15" fill="#202124">HSL</text><text x="840" y="615" text-anchor="end" font-size="15" fill="#5f6166">hsl(210, 100%, 52%)</text></g><g class="sa s-tmp cp-n2"><rect x="580" y="432" width="244" height="30" rx="3" fill="#202124"/><text x="592" y="452" font-size="14" fill="#e8eaed">Скопировано rgb(10, 132, 255)</text></g><g class="sa cp-sel"><rect width="1200" height="750" fill="#000" fill-opacity=".4" mask="url(#cp-hole)"/><rect class="sa cp-grow" x="360" y="180" width="600" height="200" fill="none" stroke="#3399ff" stroke-width="1.5" vector-effect="non-scaling-stroke"/><g class="sa cp-ui"><g fill="#fff" stroke="#3399ff" stroke-width="1.2"><rect x="356.5" y="176.5" width="7" height="7"/><rect x="656.5" y="176.5" width="7" height="7"/><rect x="956.5" y="176.5" width="7" height="7"/><rect x="356.5" y="276.5" width="7" height="7"/><rect x="956.5" y="276.5" width="7" height="7"/><rect x="356.5" y="376.5" width="7" height="7"/><rect x="656.5" y="376.5" width="7" height="7"/><rect x="956.5" y="376.5" width="7" height="7"/></g><rect x="360" y="150" width="77" height="22" rx="2" fill="#202124"/><text x="398.5" y="165" text-anchor="middle" fill="#fff" font-size="12">600 × 200</text><g transform="translate(140 -116)">
+        <rect x="830" y="208" width="38" height="288" rx="7" fill="#27282b"/>
+        <g fill="none" stroke="#dcdee1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M842 233 852 223"/><rect x="842" y="249" width="14" height="10" rx="1.2"/><path d="M842 289 856 275"/>
+        <path d="M846.5 318.5 842.5 314.5a1.4 1.4 0 0 1 0-2l8-8a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2l-8 8a1.4 1.4 0 0 1-2 0ZM846 309l5 5"/>
+        <path d="M843 331h12M849 331v14"/><circle cx="849" cy="366" r="7"/><rect x="842" y="415" width="14" height="14" rx="2"/>
+        </g>
+        <g fill="#dcdee1">
+        <path d="M857 219 849.5 221 855 226.5Z"/>
+        <path d="M859 232v4h-4ZM859 260v4h-4ZM859 288v4h-4ZM859 316v4h-4ZM859 344v4h-4ZM859 428v4h-4Z" fill-opacity=".85"/>
+        <path d="M848 362.5h1.6V370M847 370h4" stroke="#dcdee1" stroke-width="1.3" fill="none"/>
+        <rect x="843.5" y="388.5" width="3.5" height="3.5"/><rect x="851" y="388.5" width="3.5" height="3.5"/><rect x="847.25" y="392.25" width="3.5" height="3.5"/>
+        <rect x="843.5" y="396" width="3.5" height="3.5"/><rect x="851" y="396" width="3.5" height="3.5"/>
+        <rect x="845.5" y="418.5" width="7" height="7" rx="1" fill-opacity=".6"/>
+        </g>
+        <circle cx="849" cy="450" r="6.5" fill="#ff3b30" stroke="#dcdee1" stroke-width="1.5"/>
+        <rect x="842.5" y="471.5" width="13" height="13" rx="2.5" fill="#9a9b9e" stroke="#dcdee1" stroke-width="1.3"/>
+        </g><g transform="translate(140 -116)">
+        <rect x="614" y="504" width="206" height="38" rx="7" fill="#27282b"/>
+        <g fill="none" stroke="#dcdee1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M629 519h7a4 4 0 0 1 0 8h-5M629 519l3-3M629 519l3 3"/>
+        <path d="M655 520v-3h3M664 517h3v3M667 526v3h-3M658 529h-3v-3"/>
+        <path d="M689 516h-5.5a1.5 1.5 0 0 0-1.5 1.5v10a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5V523M688 525l7.5-7.5 2 2L690 527h-2Z"/>
+        <rect x="714" y="519" width="9" height="10" rx="1.5"/><path d="M711 526v-7.5a1.5 1.5 0 0 1 1.5-1.5H719"/>
+        <path d="M745 527v-10M741 521l4-4 4 4M739 525v2.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V525"/>
+        <path d="M773 516v10M769 522l4 4 4-4M767 525v2.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V525"/>
+        <path d="M796 518l10 10M806 518l-10 10"/>
+        </g>
+        </g></g><path class="sa cp-line" d="M620 280H700" stroke="#202124" stroke-width="5"/><path class="sa cp-end" d="M620 272v16M700 272v16" stroke="#202124" stroke-width="5"/><path class="sa cp-line" d="M620 280H700" stroke="#fff" stroke-width="2"/><path class="sa cp-end" d="M620 272v16M700 272v16" stroke="#fff" stroke-width="2"/><g class="sa cp-end"><rect x="668" y="292" width="62" height="26" fill="#202124"/><text x="699" y="310" text-anchor="middle" font-size="15" fill="#e8eaed">80 px</text></g></g><g class="sa s-tmp cp-kc"><rect x="218.0" y="608" width="44" height="44" rx="10" fill="#18181b" fill-opacity=".92"/><text x="240" y="638.64" text-anchor="middle" fill="#fff" font-size="24" font-weight="600">C</text></g><g class="sa s-tmp cp-km"><rect x="218.0" y="608" width="44" height="44" rx="10" fill="#18181b" fill-opacity=".92"/><text x="240" y="638.64" text-anchor="middle" fill="#fff" font-size="24" font-weight="600">M</text></g><circle class="sa s-rip cp-r1" cx="556" cy="474" r="16" fill="none" stroke="#fff" stroke-width="2"/><g class="sa cp-cur s-cur"><path d="M0 0V24L6.5 18 11 28.5 15.5 26.5 11 16.5H19.5Z" fill="#0b0b0c" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></g></g></svg><figcaption>Пипетка копирует цвет кнопки, линейка показывает расстояние между блоками</figcaption></figure>
+        <h2>Как узнать цвет на экране</h2>
+        <ol>
+          <li>Нажмите PrtSc, как для обычного снимка. Область выделять не нужно.</li>
+          <li>Наведите курсор на нужную точку. Лупа покажет пиксели вокруг неё, координаты и цвет.</li>
+          <li>Нажмите C, чтобы скопировать HEX. Окно снимка останется открытым, поэтому можно взять несколько цветов подряд.</li>
+          <li>Нажмите Esc, когда закончите.</li>
+        </ol>
+        <p>Нужен другой формат? Щёлкните по точке правой кнопкой мыши и выберите его в меню.</p>
+        <h2>В каких форматах копируется цвет</h2>
+        <table>
+          <thead><tr><th scope="col">Формат</th><th scope="col">Пример</th><th scope="col">В меню</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">HEX</th><td>#0A84FF</td><td>Сразу</td></tr>
+            <tr><th scope="row">HEX без #</th><td>0A84FF</td><td>Сразу</td></tr>
+            <tr><th scope="row">RGB</th><td>rgb(10, 132, 255)</td><td>Сразу</td></tr>
+            <tr><th scope="row">HSL</th><td>hsl(210, 100%, 52%)</td><td>Сразу</td></tr>
+            <tr><th scope="row">0x</th><td>0x0A84FF</td><td>Включается в настройках</td></tr>
+            <tr><th scope="row">ARGB</th><td>0xFF0A84FF</td><td>Включается в настройках</td></tr>
+          </tbody>
+        </table>
+        <p>Набор форматов меняется в настройках: «Снимок» → «Пипетка». Формат ARGB пригодится для Android и Flutter.</p>
+        <h2>Как измерить расстояние в пикселях</h2>
+        <ol>
+          <li>Выделите область, в которой нужно что-то измерить.</li>
+          <li>Нажмите M.</li>
+          <li>Протяните линию от одной точки до другой. Рядом появится длина, например «80 px».</li>
+        </ol>
+        <p>У наклонной линии видны и ширина с высотой: «241 px · 200 × 134». С клавишей Shift линия идёт ровно по горизонтали, вертикали или под углом 45°.</p>
+        <p>Сверяете страницу с макетом? Снимок макета можно <a href="../../../ru/features/pin/">закрепить поверх окон</a>.</p>
+        <h2>Как работает лупа</h2>
+        <p>Лупа увеличивает область 15 × 15 пикселей в восемь раз и делит её сеткой, так что каждый пиксель виден отдельно. Она появляется и тогда, когда вы тянете рамку или рисуете, поэтому легко попасть точно в край кнопки.</p>
+        <p>Остальные клавиши окна снимка собраны в инструкции <a href="../../../ru/docs/hotkeys/">«Горячие клавиши»</a>, а стрелки, рамки и подписи — на странице <a href="../../../ru/features/annotate/">разметки</a>.</p>
+        <section aria-labelledby="page-faq">
+          <h2 id="page-faq">Вопросы и ответы</h2>
+          <div class="faq">
+          <details>
+            <summary><h3>Влияет ли затемнение экрана на цвет?</h3></summary>
+            <p>Нет. Пока открыто окно снимка, экран затемнён, но пипетка и лупа берут цвет из исходного изображения.</p>
+          </details>
+          <details>
+            <summary><h3>Останется ли линейка на снимке?</h3></summary>
+            <p>Нет. Это временное измерение: в буфер, файл и загруженный снимок линейка не попадает.</p>
+          </details>
+          <details>
+            <summary><h3>Почему размер отличается от размера в CSS?</h3></summary>
+            <p>Линейка считает физические пиксели, те же, что будут в файле. Если в Windows включён масштаб 150 %, элемент шириной 100 px в CSS займёт на экране 150 пикселей.</p>
+          </details>
+          <details>
+            <summary><h3>Можно ли выключить лупу?</h3></summary>
+            <p>Да, в настройках на вкладке «Снимок». Пипетка продолжит работать: пока зажата правая кнопка мыши, лупа всё равно видна.</p>
+          </details>
+          </div>
+        </section>
+        <section aria-labelledby="page-related">
+          <h2 id="page-related">Смотрите также</h2>
+          <ul class="related">
+          <li><a href="../../../ru/features/annotate/">Разметка</a></li>
+          <li><a href="../../../ru/docs/hotkeys/">Горячие клавиши</a></li>
+          <li><a href="../../../ru/download/">Скачать</a></li>
+          </ul>
+        </section>
+        </article>
+      </div>
+      <section class="block cta" aria-labelledby="cta-title">
+        <h2 class="section-title" id="cta-title">Попробуйте BLNK</h2>
+        <p>Около 6 МБ, ставится за секунды.</p>
+        <div class="downloads">
+            <button class="button share" type="button" hidden data-url="https://blnkapp.com/ru/" data-text="BLNK — скриншотер для Windows. Скачать на компьютере:" data-done="Ссылка скопирована"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg><span>Отправить ссылку на ПК</span></button>
+            <a class="button" data-asset="_x64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_x64-setup.exe">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.3 6.5 1.4v6.2H0zM7.3 1.3 16 0v7.6H7.3zM0 8.4h6.5v6.2L0 13.7zM7.3 8.4H16V16l-8.7-1.3z"/></svg><span>Скачать для Windows</span>
+            </a>
+            <a class="alt" data-asset="_arm64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_arm64-setup.exe">Windows на ARM</a>
+          </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <a class="brand" href="../../../ru/"><svg class="logo" viewBox="-6.75 -6.75 619.35 168.8" aria-hidden="true" focusable="false"><path transform="translate(-6.75 -6.75) scale(1.688)" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/><path transform="translate(220.3 27.65)" fill="currentColor" d="M85.43 69.32Q85.43 84.03 75.1 92.02Q64.78 100 45.61 100H0V0H42.47Q82.29 0 82.29 24.2Q82.29 29.43 79.78 33.79Q77.27 38.15 72.14 41.42Q67.02 44.7 60.88 45.89V46.16Q67.99 47 73.64 50.38Q79.29 53.77 82.36 58.82Q85.43 63.88 85.43 69.32Z M50.28 29.43Q50.28 20.15 35.7 20.15H30.13V39.05H38.84Q43.86 39.05 47.07 36.37Q50.28 33.68 50.28 29.43Z M53.42 69.18Q53.42 64.85 50.28 62.06Q47.14 59.27 41.98 59.27H30.13V79.71H40.17Q46.3 79.71 49.86 76.88Q53.42 74.06 53.42 69.18Z M101.53 100V0H131.66V76.43H166.11V100Z M251.53 100 216.24 51.74Q212.06 46.03 209.41 41.42H209.13Q209.55 48.81 209.55 58.02V100H181.65V0H210.11L243.93 45.89Q244.56 46.79 245.46 48.05Q246.37 49.3 247.27 50.63Q248.18 51.95 248.98 53.21Q249.79 54.46 250.2 55.44H250.48Q250.06 52.37 250.06 44.84V0H277.96V100Z M355.78 100 333.6 57.74Q331.37 52.72 330.95 50.84H330.61V100H300.48V0H330.61V47.56H330.95Q332.28 43.79 333.95 40.59L353.9 0H389.6L361.22 47.7L392.32 100Z"/></svg><span class="sr-only">BLNK</span></a>
+        <p lang="en">Capture ideas before they’re gone</p>
+      </div>
+      <div class="footer-grid">
+      <div>
+        <h2>Продукт</h2>
+        <ul>
+          <li><a href="../../../ru/download/">Скачать</a></li>
+          <li><a href="../../../ru/features/">Возможности</a></li>
+          <li><a href="../../../ru/changelog/">Что нового</a></li>
+          <li><a href="../../../ru/beta/">Бета-программа</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Возможности</h2>
+        <ul>
+          <li><a href="../../../ru/features/screen-recorder/">Запись экрана</a></li>
+          <li><a href="../../../ru/features/scrolling-capture/">Длинный скриншот</a></li>
+          <li><a href="../../../ru/features/series/">Серия снимков</a></li>
+          <li><a href="../../../ru/features/annotate/">Разметка</a></li>
+          <li><a href="../../../ru/features/color-picker/">Пипетка и линейка</a></li>
+          <li><a href="../../../ru/features/blur/">Скрытие личных данных</a></li>
+          <li><a href="../../../ru/features/pin/">Закрепление поверх окон</a></li>
+          <li><a href="../../../ru/features/share-link/">Приватные ссылки</a></li>
+          <li><a href="../../../ru/features/history/">История снимков</a></li>
+          <li><a href="../../../ru/features/performance/">Скорость и технологии</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Инструкции</h2>
+        <ul>
+          <li><a href="../../../ru/docs/screenshot-windows/">Скриншот на компьютере</a></li>
+          <li><a href="../../../ru/docs/screen-record-windows/">Запись экрана на компьютере</a></li>
+          <li><a href="../../../ru/docs/where-screenshots-saved/">Куда сохраняются скриншоты</a></li>
+          <li><a href="../../../ru/docs/getting-started/">Первый запуск</a></li>
+          <li><a href="../../../ru/docs/hotkeys/">Горячие клавиши</a></li>
+          <li><a href="../../../ru/docs/troubleshooting/">Решение проблем</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Проект</h2>
+        <ul>
+          <li><a href="../../../ru/about/">О проекте</a></li>
+          <li><a href="../../../ru/privacy/">Конфиденциальность</a></li>
+          <li><a href="https://github.com/blnk-app/blnk/releases">Все версии</a></li>
+          <li><a href="https://github.com/blnk-app/blnk/issues">Поддержка</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 BLNK</p>
+        <details class="lang-menu in-footer"><summary><span class="sr-only">Язык: </span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>Русский</span></summary><ul aria-label="Язык"><li class="lang-en"><a href="../../../features/color-picker/" hreflang="en" lang="en">English</a></li><li class="lang-ru"><a href="../../../ru/features/color-picker/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li><li class="lang-uk"><a href="../../../uk/features/color-picker/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
+      </div>
+    </footer>
+  </div>
+  <a class="to-top" href="#" aria-label="Наверх"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <script src="../../../app.js?v=221844b7" defer></script>
+</body>
+</html>

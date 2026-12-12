@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark) and (min-width: 761px)">
+  <meta name="theme-color" content="#ffffff">
+  <script>(function(d){d.classList.add("js");if(matchMedia("(pointer: coarse)").matches&&!/Windows NT/.test(navigator.userAgent))d.classList.add("phone");var t=null;try{t=localStorage.getItem("theme")}catch(e){}var narrow=matchMedia("(max-width: 760px)").matches;if(narrow){document.querySelectorAll("meta[name=theme-color]").forEach(function(m){m.content="#ffffff"})}if(t==="dark"||t==="light"){d.dataset.theme=t;if(!narrow)document.querySelectorAll("meta[name=theme-color]").forEach(function(m){m.content=t==="dark"?"#0b0b0c":"#ffffff"})}if(!narrow&&(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)))d.classList.add("dark");try{if(localStorage.getItem("beta-bar")==="closed")d.classList.add("no-beta-bar")}catch(e){}try{if(/(^|; )geo=UA/.test(document.cookie)||(navigator.languages||[navigator.language||""]).some(function(l){return/^uk/i.test(l)}))d.classList.add("no-ru")}catch(e){}})(document.documentElement)</script>
+  <title>BLNK — Screenshot Tool and Screen Recorder</title>
+  <meta name="description" content="Capture an area, annotate it right on screen, get a link on your clipboard, or record your screen with sound. A lightweight native app for Windows 10 and 11 with no ads or tracking, coming soon to Mac.">
+  <link rel="canonical" href="https://blnkapp.com/">
+  <link rel="alternate" hreflang="en" href="https://blnkapp.com/">
+  <link rel="alternate" hreflang="ru" href="https://blnkapp.com/ru/">
+  <link rel="alternate" hreflang="uk" href="https://blnkapp.com/uk/">
+  <link rel="alternate" hreflang="x-default" href="https://blnkapp.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BLNK">
+  <meta property="og:title" content="BLNK — Screenshot Tool and Screen Recorder">
+  <meta property="og:description" content="Capture an area, annotate it right on screen, get a link on your clipboard, or record your screen with sound. A lightweight native app for Windows 10 and 11 with no ads or tracking, coming soon to Mac.">
+  <meta property="og:url" content="https://blnkapp.com/">
+  <meta property="og:image" content="https://blnkapp.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BLNK — Capture ideas before they’re gone">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-site-verification" content="6lBk9ajfS2st2dd7YmWNk2uYQ9sTA4eKZxbR4c55Ggk">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=59113eac">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BLNK",
+    "url": "https://blnkapp.com/",
+    "description": "Capture an area, annotate it right on screen, get a link on your clipboard, or record your screen with sound. A lightweight native app for Windows 10 and 11 with no ads or tracking, coming soon to Mac.",
+    "applicationCategory": "MultimediaApplication",
+    "applicationSubCategory": "Screenshot tool",
+    "operatingSystem": "Windows 10, Windows 11",
+    "downloadUrl": "https://blnkapp.com/download/",
+    "inLanguage": [
+      "en",
+      "ru",
+      "uk"
+    ],
+    "image": "https://blnkapp.com/og.png",
+    "author": {
+      "@type": "Organization",
+      "name": "BLNK",
+      "url": "https://blnkapp.com/"
+    },
+    "softwareVersion": "0.1.0-beta.16",
+    "fileSize": "6.0MB"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BLNK",
+    "url": "https://blnkapp.com/",
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does BLNK cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BLNK is free in public beta until 1 March 2027. A subscription and a lifetime licence come after that, and we’ll publish the prices in advance. Every beta tester gets a year of Pro — see the beta programme page."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does BLNK work on Mac?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BLNK runs on Windows 10 and 11 (x64 and ARM64). The macOS version for Apple Silicon is in testing and will be available soon."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are my screenshots stored?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On your computer, in the folder you choose. The history is stored locally too. Nothing is uploaded unless you send it yourself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who can see a screenshot I share by link?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only someone who has the link. The file sits in your own storage, not on a BLNK server, and you can delete it right from the screenshot history."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can hidden information be recovered from a screenshot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not from under fill: there’s nothing left to recover, so use fill for passwords and card numbers. Blur and pixelate also change the file’s pixels, but large text under them can sometimes be guessed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is BLNK different from other screenshot tools?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BLNK asks for no account and shows no ads, and it sends screenshots only where you tell it to. There are few settings, and all of them are at hand."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the default hotkeys?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On Windows: PrtSc for an area, Shift+PrtSc for the whole screen, Ctrl+PrtSc for a window. On macOS: Option+Shift+1, 2 and 3. All of them can be changed in the settings; see the Hotkeys guide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does BLNK update?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BLNK checks GitHub for new versions and installs them after you confirm. Every update is signed and the signature is verified before installing. Automatic checks can be turned off."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "BLNK",
+    "url": "https://blnkapp.com/",
+    "logo": "https://blnkapp.com/apple-touch-icon.png",
+    "sameAs": [
+      "https://github.com/blnk-app/blnk"
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="lang-banner" hidden></div>
+  <div class="beta-bar">
+    <p>BLNK is in beta and free until 1 March 2027. Become a beta tester and get a year of Pro. <a href="beta/">Apply →</a></p>
+    <button class="beta-bar-close" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <svg class="logo" viewBox="-6.75 -6.75 619.35 168.8" aria-hidden="true" focusable="false"><path transform="translate(-6.75 -6.75) scale(1.688)" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/><path transform="translate(220.3 27.65)" fill="currentColor" d="M85.43 69.32Q85.43 84.03 75.1 92.02Q64.78 100 45.61 100H0V0H42.47Q82.29 0 82.29 24.2Q82.29 29.43 79.78 33.79Q77.27 38.15 72.14 41.42Q67.02 44.7 60.88 45.89V46.16Q67.99 47 73.64 50.38Q79.29 53.77 82.36 58.82Q85.43 63.88 85.43 69.32Z M50.28 29.43Q50.28 20.15 35.7 20.15H30.13V39.05H38.84Q43.86 39.05 47.07 36.37Q50.28 33.68 50.28 29.43Z M53.42 69.18Q53.42 64.85 50.28 62.06Q47.14 59.27 41.98 59.27H30.13V79.71H40.17Q46.3 79.71 49.86 76.88Q53.42 74.06 53.42 69.18Z M101.53 100V0H131.66V76.43H166.11V100Z M251.53 100 216.24 51.74Q212.06 46.03 209.41 41.42H209.13Q209.55 48.81 209.55 58.02V100H181.65V0H210.11L243.93 45.89Q244.56 46.79 245.46 48.05Q246.37 49.3 247.27 50.63Q248.18 51.95 248.98 53.21Q249.79 54.46 250.2 55.44H250.48Q250.06 52.37 250.06 44.84V0H277.96V100Z M355.78 100 333.6 57.74Q331.37 52.72 330.95 50.84H330.61V100H300.48V0H330.61V47.56H330.95Q332.28 43.79 333.95 40.59L353.9 0H389.6L361.22 47.7L392.32 100Z"/></svg><span class="sr-only">BLNK</span>
+      </a>
+      <nav class="links" id="menu" aria-label="Menu">
+        <a href="features/">Features</a>
+        <a href="docs/">Guides</a>
+        <a href="download/">Download</a>
+        <a href="changelog/">Changelog</a>
+        <a href="about/">About</a>
+        <details class="lang-menu in-menu"><summary><span class="sr-only">Language: </span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><ul aria-label="Language"><li class="lang-en"><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li><li class="lang-ru"><a href="ru/" hreflang="ru" lang="ru">Русский</a></li><li class="lang-uk"><a href="uk/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
+        <button class="button share menu-cta" type="button" hidden data-url="https://blnkapp.com/" data-text="BLNK, a screenshot tool for Windows. Download it on your computer:" data-done="Link copied"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg><span>Send the link to your PC</span></button>
+      </nav>
+      <div class="tools">
+        <button class="theme-toggle in-header" type="button" hidden data-dark="Switch to dark theme" data-light="Switch to light theme" aria-label="Switch to dark theme"><svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2.6-4.3 6-6.5 10-6.5S19.4 7.7 22 12c-2.6 4.3-6 6.5-10 6.5S4.6 16.3 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg><svg class="eye-closed" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11c2.6 3.6 6 5.4 10 5.4s7.4-1.8 10-5.4"/><path d="M5.2 14.6 3.6 17M9 16.2l-.7 2.7M15 16.2l.7 2.7M18.8 14.6l1.6 2.4"/></svg></button>
+        <a class="button small" data-asset="_x64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_x64-setup.exe">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.3 6.5 1.4v6.2H0zM7.3 1.3 16 0v7.6H7.3zM0 8.4h6.5v6.2L0 13.7zM7.3 8.4H16V16l-8.7-1.3z"/></svg><span>Download</span>
+        </a>
+        <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="menu"
+          aria-label="Open menu" data-open="Open menu" data-close="Close menu">
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-top">
+          <svg class="mark3d" viewBox="-6 -6 114 114" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop class="m1" offset="0"/><stop class="m2" offset="0.35"/><stop class="m3" offset="1"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="2.5" dy="5" stdDeviation="3.5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path filter="url(#shadow)" stroke="url(#body)" stroke-width="15" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/>
+    <path stroke="url(#gloss)" stroke-width="2" transform="translate(-1.2 -1.8)" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/>
+  </g>
+</svg>
+          <div class="hero-text">
+            <h1><span class="wordmark"><span class="sr-only">BLNK</span><svg viewBox="0 0 392.32 100" aria-hidden="true" focusable="false"><path fill="currentColor" d="M85.43 69.32Q85.43 84.03 75.1 92.02Q64.78 100 45.61 100H0V0H42.47Q82.29 0 82.29 24.2Q82.29 29.43 79.78 33.79Q77.27 38.15 72.14 41.42Q67.02 44.7 60.88 45.89V46.16Q67.99 47 73.64 50.38Q79.29 53.77 82.36 58.82Q85.43 63.88 85.43 69.32Z M50.28 29.43Q50.28 20.15 35.7 20.15H30.13V39.05H38.84Q43.86 39.05 47.07 36.37Q50.28 33.68 50.28 29.43Z M53.42 69.18Q53.42 64.85 50.28 62.06Q47.14 59.27 41.98 59.27H30.13V79.71H40.17Q46.3 79.71 49.86 76.88Q53.42 74.06 53.42 69.18Z M101.53 100V0H131.66V76.43H166.11V100Z M251.53 100 216.24 51.74Q212.06 46.03 209.41 41.42H209.13Q209.55 48.81 209.55 58.02V100H181.65V0H210.11L243.93 45.89Q244.56 46.79 245.46 48.05Q246.37 49.3 247.27 50.63Q248.18 51.95 248.98 53.21Q249.79 54.46 250.2 55.44H250.48Q250.06 52.37 250.06 44.84V0H277.96V100Z M355.78 100 333.6 57.74Q331.37 52.72 330.95 50.84H330.61V100H300.48V0H330.61V47.56H330.95Q332.28 43.79 333.95 40.59L353.9 0H389.6L361.22 47.7L392.32 100Z"/></svg></span> <span class="headline">Screenshot tool and screen recorder</span></h1>
+            <p class="slogan" lang="en">Capture ideas before they’re gone</p>
+            <div class="downloads">
+            <button class="button share" type="button" hidden data-url="https://blnkapp.com/" data-text="BLNK, a screenshot tool for Windows. Download it on your computer:" data-done="Link copied"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg><span>Send the link to your PC</span></button>
+            <a class="button" data-asset="_x64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_x64-setup.exe">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.3 6.5 1.4v6.2H0zM7.3 1.3 16 0v7.6H7.3zM0 8.4h6.5v6.2L0 13.7zM7.3 8.4H16V16l-8.7-1.3z"/></svg><span>Download for Windows</span>
+            </a>
+            <a class="alt" data-asset="_arm64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_arm64-setup.exe">Windows on ARM</a>
+          </div>
+            <p class="note" id="version">Public beta · about 6 MB · Windows 10 and 11 · coming to Mac</p>
+          </div>
+        </div>
+        <div class="strip">
+          <p class="about">A fast and simple screenshot tool for work, ideas and everyday tasks.</p>
+          <ul class="icons">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Instant capture</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span>Annotate &amp; highlight</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 12v8m-3-5 3-3 3 3"/></svg><span>Share anywhere</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C11 4 6 9 5 19"/><path d="M20 4c0 8-5 13-13 13"/><path d="M5 19 3 21"/></svg><span>Lightweight</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block idle" id="how" aria-labelledby="how-title" data-anim>
+        <h2 class="section-title" id="how-title">How it works</h2>
+        <svg class="scene" viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Part of a window is selected, an arrow and a number are added, then a “Link copied” notice appears">
+          <defs>
+            <clipPath id="scene-frame"><rect width="1200" height="720" rx="28"/></clipPath>
+            <mask id="scene-hole"><rect width="1200" height="720" fill="#fff"/><rect class="sa s-grow" x="350" y="196" width="470" height="300" fill="#000"/></mask>
+          </defs>
+          <g clip-path="url(#scene-frame)" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+            <rect class="scene-bg" width="1200" height="720"/>
+            <rect x="140" y="82" width="920" height="580" rx="16" fill="#0b0b0c" fill-opacity=".05"/>
+            <rect x="140" y="76" width="920" height="580" rx="16" fill="#0b0b0c" fill-opacity=".04"/>
+            <rect x="140" y="70" width="920" height="580" rx="16" fill="#fff"/>
+            <rect x="140.5" y="70.5" width="919" height="579" rx="15.5" fill="none" stroke="#e4e4e2"/>
+            <g fill="#e4e4e2"><circle cx="164" cy="93" r="5.5"/><circle cx="182" cy="93" r="5.5"/><circle cx="200" cy="93" r="5.5"/></g>
+            <path d="M140 116H1060M330 116V650" stroke="#ececea"/>
+            <g fill="#e4e4e2">
+              <rect x="164" y="146" width="120" height="10" rx="5" fill="#0b0b0c"/>
+              <rect x="164" y="180" width="96" height="10" rx="5"/><rect x="164" y="214" width="132" height="10" rx="5"/>
+              <rect x="164" y="248" width="84" height="10" rx="5"/><rect x="164" y="282" width="110" height="10" rx="5"/>
+            </g>
+            <rect x="370" y="146" width="250" height="20" rx="5" fill="#0b0b0c"/>
+            <rect x="370" y="178" width="170" height="10" rx="5" fill="#dcdcda"/>
+            <rect x="370.5" y="220.5" width="419" height="259" rx="11.5" fill="none" stroke="#e4e4e2"/>
+            <rect x="394" y="240" width="90" height="9" rx="4.5" fill="#cfcfcd"/>
+            <path d="M394 450H766" stroke="#ececea"/>
+            <g fill="#dcdcda">
+              <rect x="400" y="380" width="28" height="70" rx="5"/><rect x="452" y="340" width="28" height="110" rx="5"/>
+              <rect x="504" y="360" width="28" height="90" rx="5"/><rect x="556" y="300" width="28" height="150" rx="5"/>
+              <rect x="608" y="330" width="28" height="120" rx="5"/><rect x="660" y="250" width="28" height="200" rx="5" fill="#0b0b0c"/>
+              <rect x="712" y="320" width="28" height="130" rx="5"/>
+            </g>
+            <rect x="820.5" y="220.5" width="207" height="119" rx="11.5" fill="none" stroke="#e4e4e2"/>
+            <rect x="844" y="244" width="70" height="9" rx="4.5" fill="#cfcfcd"/><rect x="844" y="270" width="120" height="22" rx="5" fill="#0b0b0c"/><rect x="844" y="306" width="90" height="8" rx="4" fill="#e4e4e2"/>
+            <rect x="820.5" y="360.5" width="207" height="119" rx="11.5" fill="none" stroke="#e4e4e2"/>
+            <rect x="844" y="384" width="80" height="9" rx="4.5" fill="#cfcfcd"/><rect x="844" y="410" width="96" height="22" rx="5" fill="#0b0b0c"/><rect x="844" y="446" width="110" height="8" rx="4" fill="#e4e4e2"/>
+            <g fill="#e4e4e2"><rect x="370" y="516" width="560" height="10" rx="5"/><rect x="370" y="542" width="610" height="10" rx="5"/><rect x="370" y="568" width="480" height="10" rx="5"/></g>
+            <g class="sa s-ov">
+              <rect class="sa s-dim" width="1200" height="720" fill="#000" fill-opacity=".4" mask="url(#scene-hole)"/>
+              <rect class="sa s-grow" x="350" y="196" width="470" height="300" fill="none" stroke="#3399ff" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              <g class="sa s-badge">
+                <g fill="#fff" stroke="#3399ff" stroke-width="1.2">
+                  <rect x="346.5" y="192.5" width="7" height="7"/><rect x="581.5" y="192.5" width="7" height="7"/><rect x="816.5" y="192.5" width="7" height="7"/>
+                  <rect x="346.5" y="342.5" width="7" height="7"/><rect x="816.5" y="342.5" width="7" height="7"/>
+                  <rect x="346.5" y="492.5" width="7" height="7"/><rect x="581.5" y="492.5" width="7" height="7"/><rect x="816.5" y="492.5" width="7" height="7"/>
+                </g>
+                <rect x="350" y="166" width="74" height="22" rx="2" fill="#202124"/>
+                <text x="387" y="181" text-anchor="middle" fill="#fff" font-size="12">470 × 300</text>
+              </g>
+              <path class="sa s-arrow" d="M520 410 646 274" stroke="#ff3f34" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path class="sa s-head" d="M637 270 657 262 652 283Z" fill="#ff3f34" stroke="#ff3f34" stroke-width="2.5" stroke-linejoin="round"/>
+              <text class="sa s-word" x="546" y="270" fill="#ff3f34" font-size="24">Record</text>
+              <g class="sa s-num"><circle cx="770" cy="236" r="15" fill="#ff3b30"/><text x="770" y="241.5" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">1</text></g>
+              <g class="sa s-tb"><g transform="translate(0 0)">
+<rect x="830" y="208" width="38" height="288" rx="7" fill="#27282b"/><rect class="sa s-on1" x="833" y="213" width="32" height="26" rx="5" fill="#3399ff"/><rect class="sa s-on2" x="833" y="353" width="32" height="26" rx="5" fill="#3399ff"/>
+<g fill="none" stroke="#dcdee1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M842 233 852 223"/><rect x="842" y="249" width="14" height="10" rx="1.2"/><path d="M842 289 856 275"/>
+<path d="M846.5 318.5 842.5 314.5a1.4 1.4 0 0 1 0-2l8-8a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2l-8 8a1.4 1.4 0 0 1-2 0ZM846 309l5 5"/>
+<path d="M843 331h12M849 331v14"/><circle cx="849" cy="366" r="7"/><rect x="842" y="415" width="14" height="14" rx="2"/>
+</g>
+<g fill="#dcdee1">
+<path d="M857 219 849.5 221 855 226.5Z"/>
+<path d="M859 232v4h-4ZM859 260v4h-4ZM859 288v4h-4ZM859 316v4h-4ZM859 344v4h-4ZM859 428v4h-4Z" fill-opacity=".85"/>
+<path d="M848 362.5h1.6V370M847 370h4" stroke="#dcdee1" stroke-width="1.3" fill="none"/>
+<rect x="843.5" y="388.5" width="3.5" height="3.5"/><rect x="851" y="388.5" width="3.5" height="3.5"/><rect x="847.25" y="392.25" width="3.5" height="3.5"/>
+<rect x="843.5" y="396" width="3.5" height="3.5"/><rect x="851" y="396" width="3.5" height="3.5"/>
+<rect x="845.5" y="418.5" width="7" height="7" rx="1" fill-opacity=".6"/>
+</g>
+<circle cx="849" cy="450" r="6.5" fill="#ff3b30" stroke="#dcdee1" stroke-width="1.5"/>
+<rect x="842.5" y="471.5" width="13" height="13" rx="2.5" fill="#9a9b9e" stroke="#dcdee1" stroke-width="1.3"/>
+</g></g>
+              <g class="sa s-tb"><g transform="translate(0 0)">
+<rect x="614" y="504" width="206" height="38" rx="7" fill="#27282b"/>
+<g fill="none" stroke="#dcdee1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M629 519h7a4 4 0 0 1 0 8h-5M629 519l3-3M629 519l3 3"/>
+<path d="M655 520v-3h3M664 517h3v3M667 526v3h-3M658 529h-3v-3"/>
+<path d="M689 516h-5.5a1.5 1.5 0 0 0-1.5 1.5v10a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5V523M688 525l7.5-7.5 2 2L690 527h-2Z"/>
+<rect x="714" y="519" width="9" height="10" rx="1.5"/><path d="M711 526v-7.5a1.5 1.5 0 0 1 1.5-1.5H719"/>
+<path d="M745 527v-10M741 521l4-4 4 4M739 525v2.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V525"/>
+<path d="M773 516v10M769 522l4 4 4-4M767 525v2.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V525"/>
+<path d="M796 518l10 10M806 518l-10 10"/>
+</g>
+</g></g>
+            </g>
+            <circle class="sa s-rip s-r1" cx="849" cy="226" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+            <circle class="sa s-rip s-r2" cx="849" cy="366" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+            <circle class="sa s-rip s-r3" cx="770" cy="236" r="16" fill="none" stroke="#0b0b0c" stroke-width="2"/>
+            <circle class="sa s-rip s-r4" cx="745" cy="523" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+            <g class="sa s-toast">
+              <rect x="820" y="590" width="350" height="104" rx="10" fill="#27282b"/>
+              <rect x="834" y="604" width="64" height="76" rx="3" fill="#fff"/>
+              <g fill="#dcdcda"><rect x="842" y="650" width="6" height="20" rx="1"/><rect x="851" y="642" width="6" height="28" rx="1"/><rect x="860" y="646" width="6" height="24" rx="1"/><rect x="869" y="636" width="6" height="34" rx="1"/><rect x="878" y="626" width="6" height="44" rx="1" fill="#0b0b0c"/><rect x="887" y="640" width="6" height="30" rx="1"/></g>
+              <rect x="842" y="612" width="30" height="4" rx="2" fill="#0b0b0c"/>
+              <path d="M860 648 876 632" stroke="#ff3f34" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="914" y="622" fill="#fff" font-size="15.5">Link copied</text>
+              <text x="914" y="643" fill="#9a9b9e" font-size="12.5">470 × 300</text>
+              <g fill="none" stroke="#dcdee1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="914" y="655" width="26" height="26" rx="4" stroke="#55565b"/>
+                <rect x="946" y="655" width="26" height="26" rx="4" stroke="#55565b"/>
+                <rect x="978" y="655" width="26" height="26" rx="4" stroke="#55565b"/>
+                <path d="M927 662h-4.5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-4.5M926 670l6-6 1.8 1.8-6 6H926Z"/>
+                <path d="M956 662h6M957.5 662v6l-2 2h9l-2-2v-6M959 670v5"/>
+                <path d="M985.5 666v-4h11v4M985.5 672h-1.5v-6h14v6h-1.5M987 670h8v5h-8Z"/>
+              </g>
+            </g>
+            <g class="sa s-cur"><path d="M0 0V24L6.5 18 11 28.5 15.5 26.5 11 16.5H19.5Z" fill="#0b0b0c" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></g>
+          </g>
+        </svg>
+        <ol class="steps how-steps">
+          <li class="step">
+            <h3>Press a hotkey</h3>
+            <p>PrtSc on Windows. Select an area, the whole screen or a window; the magnifier shows coordinates and pixel colour.</p>
+          </li>
+          <li class="step">
+            <h3>Annotate right there</h3>
+            <p>The toolbar appears right next to the selection, so there’s no separate editor to open.</p>
+          </li>
+          <li class="step">
+            <h3>Copy, save or share</h3>
+            <p>One click copies the image, saves it to a folder or uploads it to your storage and puts a private link in the clipboard.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="features" aria-labelledby="features-title">
+        <h2 class="section-title" id="features-title">Features</h2>
+        <div class="features">
+          <article class="feature">
+            <h3><a href="features/screen-recorder/">Screen recording</a></h3>
+            <p>Record any area of the screen to MP4 with computer sound and microphone, or to GIF. 30 or 60 frames per second, pause, and Esc to stop.</p>
+          </article>
+          <article class="feature">
+            <h3><a href="features/annotate/">Twelve annotation tools</a></h3>
+            <p>Arrow, line, box, text, numbers, highlighter, pencil, blur, pixelate, fill and spotlight sit on the toolbar by the selection. Ellipse lives in the editor, along with cropping.</p>
+          </article>
+          <article class="feature">
+            <h3><a href="features/blur/">Hide private data</a></h3>
+            <p>Blur, pixelate or fill anything by hand. BLNK can also find browser tabs and bookmarks and blur them for you.</p>
+          </article>
+          <article class="feature">
+            <h3><a href="features/share-link/">A private link</a></h3>
+            <p>Upload screenshots and recordings to your own S3, Cloudflare R2, Google Drive, HTTP address, FTP or SFTP. The file name is 22 random characters and the file carries no metadata.</p>
+          </article>
+          <article class="feature">
+            <h3><a href="features/">All features</a></h3>
+            <p>History where annotations stay editable for 7 days, pinned screenshots, colour picker, print, drag from the notification and more.</p>
+          </article>
+          <article class="feature">
+            <h3><a href="features/scrolling-capture/">Scrolling screenshot</a></h3>
+            <p>Scroll with the mouse wheel and BLNK stitches a page, chat or document into one shot up to 30,000 pixels tall. Windows only for now.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block privacy-short" aria-labelledby="speed-title">
+        <h2 class="section-title" id="speed-title">Small by design</h2>
+        <p>BLNK is a native Rust app. At idle it uses about 4.5 MB of memory, and the selection appears in about 80 ms.</p>
+        <a href="features/performance/">How BLNK stays light →</a>
+      </section>
+
+      <section class="block privacy-short" aria-labelledby="privacy-title">
+        <h2 class="section-title" id="privacy-title">Your screenshots stay yours</h2>
+        <p>BLNK collects nothing and sends nothing on its own. It only goes online to check for updates and to upload a screenshot where you tell it to.</p>
+        <a href="privacy/">Privacy policy →</a>
+      </section>
+
+      <section class="block" id="faq" aria-labelledby="faq-title">
+        <h2 class="section-title" id="faq-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary><h3>How much does BLNK cost?</h3></summary>
+            <p>BLNK is free in public beta until 1 March 2027. A subscription and a lifetime licence come after that, and we’ll publish the prices in advance. Every beta tester gets a year of Pro — see the beta programme page.</p>
+          </details>
+          <details>
+            <summary><h3>Does BLNK work on Mac?</h3></summary>
+            <p>BLNK runs on Windows 10 and 11 (x64 and ARM64). The macOS version for Apple Silicon is in testing and will be available soon.</p>
+          </details>
+          <details>
+            <summary><h3>Where are my screenshots stored?</h3></summary>
+            <p>On your computer, in the folder you choose. The history is stored locally too. Nothing is uploaded unless you send it yourself.</p>
+          </details>
+          <details>
+            <summary><h3>Who can see a screenshot I share by link?</h3></summary>
+            <p>Only someone who has the link. The file sits in your own storage, not on a BLNK server, and you can delete it right from the screenshot history.</p>
+          </details>
+          <details>
+            <summary><h3>Can hidden information be recovered from a screenshot?</h3></summary>
+            <p>Not from under fill: there’s nothing left to recover, so use fill for passwords and card numbers. Blur and pixelate also change the file’s pixels, but large text under them can sometimes be guessed.</p>
+          </details>
+          <details>
+            <summary><h3>How is BLNK different from other screenshot tools?</h3></summary>
+            <p>BLNK asks for no account and shows no ads, and it sends screenshots only where you tell it to. There are few settings, and all of them are at hand.</p>
+          </details>
+          <details>
+            <summary><h3>What are the default hotkeys?</h3></summary>
+            <p>On Windows: PrtSc for an area, Shift+PrtSc for the whole screen, Ctrl+PrtSc for a window. On macOS: Option+Shift+1, 2 and 3. All of them can be changed in the settings; see the Hotkeys guide.</p>
+          </details>
+          <details>
+            <summary><h3>How does BLNK update?</h3></summary>
+            <p>BLNK checks GitHub for new versions and installs them after you confirm. Every update is signed and the signature is verified before installing. Automatic checks can be turned off.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="block cta" aria-labelledby="cta-title">
+        <h2 class="section-title" id="cta-title">Try BLNK now</h2>
+        <p>About 6 MB, installs in seconds.</p>
+        <div class="downloads">
+            <button class="button share" type="button" hidden data-url="https://blnkapp.com/" data-text="BLNK, a screenshot tool for Windows. Download it on your computer:" data-done="Link copied"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg><span>Send the link to your PC</span></button>
+            <a class="button" data-asset="_x64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_x64-setup.exe">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.3 6.5 1.4v6.2H0zM7.3 1.3 16 0v7.6H7.3zM0 8.4h6.5v6.2L0 13.7zM7.3 8.4H16V16l-8.7-1.3z"/></svg><span>Download for Windows</span>
+            </a>
+            <a class="alt" data-asset="_arm64-setup.exe" href="https://github.com/blnk-app/blnk/releases/download/v0.1.0-beta.16/blnk_0.1.0-beta.16_arm64-setup.exe">Windows on ARM</a>
+          </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <a class="brand" href="./"><svg class="logo" viewBox="-6.75 -6.75 619.35 168.8" aria-hidden="true" focusable="false"><path transform="translate(-6.75 -6.75) scale(1.688)" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" d="M34 11H19.4A8.4 8.4 0 0 0 11 19.4V34M66 11h14.6a8.4 8.4 0 0 1 8.4 8.4V34M34 89H19.4A8.4 8.4 0 0 1 11 80.6V66M66 89h14.6a8.4 8.4 0 0 0 8.4-8.4V66"/><path transform="translate(220.3 27.65)" fill="currentColor" d="M85.43 69.32Q85.43 84.03 75.1 92.02Q64.78 100 45.61 100H0V0H42.47Q82.29 0 82.29 24.2Q82.29 29.43 79.78 33.79Q77.27 38.15 72.14 41.42Q67.02 44.7 60.88 45.89V46.16Q67.99 47 73.64 50.38Q79.29 53.77 82.36 58.82Q85.43 63.88 85.43 69.32Z M50.28 29.43Q50.28 20.15 35.7 20.15H30.13V39.05H38.84Q43.86 39.05 47.07 36.37Q50.28 33.68 50.28 29.43Z M53.42 69.18Q53.42 64.85 50.28 62.06Q47.14 59.27 41.98 59.27H30.13V79.71H40.17Q46.3 79.71 49.86 76.88Q53.42 74.06 53.42 69.18Z M101.53 100V0H131.66V76.43H166.11V100Z M251.53 100 216.24 51.74Q212.06 46.03 209.41 41.42H209.13Q209.55 48.81 209.55 58.02V100H181.65V0H210.11L243.93 45.89Q244.56 46.79 245.46 48.05Q246.37 49.3 247.27 50.63Q248.18 51.95 248.98 53.21Q249.79 54.46 250.2 55.44H250.48Q250.06 52.37 250.06 44.84V0H277.96V100Z M355.78 100 333.6 57.74Q331.37 52.72 330.95 50.84H330.61V100H300.48V0H330.61V47.56H330.95Q332.28 43.79 333.95 40.59L353.9 0H389.6L361.22 47.7L392.32 100Z"/></svg><span class="sr-only">BLNK</span></a>
+        <p lang="en">Capture ideas before they’re gone</p>
+      </div>
+      <div class="footer-grid">
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="download/">Download</a></li>
+          <li><a href="features/">Features</a></li>
+          <li><a href="changelog/">Changelog</a></li>
+          <li><a href="beta/">Beta programme</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Features</h2>
+        <ul>
+          <li><a href="features/screen-recorder/">Screen recording</a></li>
+          <li><a href="features/scrolling-capture/">Scrolling screenshot</a></li>
+          <li><a href="features/series/">Capture series</a></li>
+          <li><a href="features/annotate/">Annotation</a></li>
+          <li><a href="features/color-picker/">Color picker and ruler</a></li>
+          <li><a href="features/blur/">Hiding private data</a></li>
+          <li><a href="features/pin/">Pin on top</a></li>
+          <li><a href="features/share-link/">Private links</a></li>
+          <li><a href="features/history/">Screenshot history</a></li>
+          <li><a href="features/performance/">Speed and technology</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="docs/screenshot-windows/">Screenshot on Windows</a></li>
+          <li><a href="docs/screen-record-windows/">Screen record on Windows</a></li>
+          <li><a href="docs/where-screenshots-saved/">Where screenshots go</a></li>
+          <li><a href="docs/getting-started/">Getting started</a></li>
+          <li><a href="docs/hotkeys/">Hotkeys</a></li>
+          <li><a href="docs/troubleshooting/">Troubleshooting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="about/">About</a></li>
+          <li><a href="privacy/">Privacy</a></li>
+          <li><a href="https://github.com/blnk-app/blnk/releases">All versions</a></li>
+          <li><a href="https://github.com/blnk-app/blnk/issues">Support</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 BLNK</p>
+        <details class="lang-menu in-footer"><summary><span class="sr-only">Language: </span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><ul aria-label="Language"><li class="lang-en"><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li><li class="lang-ru"><a href="ru/" hreflang="ru" lang="ru">Русский</a></li><li class="lang-uk"><a href="uk/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
+      </div>
+    </footer>
+  </div>
+  <a class="to-top" href="#" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <script src="app.js?v=221844b7" defer></script>
+</body>
+</html>
